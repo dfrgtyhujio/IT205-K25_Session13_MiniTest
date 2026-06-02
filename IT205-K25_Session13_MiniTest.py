@@ -10,6 +10,7 @@ parking = [
         'owner': 'Tran Van B'
     }
 ]
+id_counter = 3
 
 while True:
     print("""\n       QUẢN LÝ BÃI XE - SMART PARKING
@@ -22,7 +23,7 @@ while True:
     choice = input("Nhập lựa chọn:")
     
     if choice == '1':
-        id = len(parking) + 1
+        id = id_counter
         
         type = input("Nhập loại xe: ").strip()
         if type == "":
@@ -35,6 +36,7 @@ while True:
             continue
         
         parking.append({"id": id, "type": type, "owner": owner})
+        id_counter += 1
         
         
     elif choice == "2":
